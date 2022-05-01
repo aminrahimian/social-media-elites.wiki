@@ -9,7 +9,7 @@ The first one is called the stochastic block model, which is one of the most gen
 
 The second one is called the elites model, which means there is an extremely influential agent in each group and is connected to all the agents in that group. To make sure that the number of edges and other irrelevant factors does not make noise, some random edges with probabilities between those who are not elites are also simulated, to ensure that the expected value of the number of edges between groups and within groups is the same.
 
-In these two models, we can see that the influencial power of the elite is in extreme conditions. For the first model, the influential power of the elite is zero, since all the edges are generated in a completely random way, and all the agents in the group are the same. In the second model, in influential power of the elite is the most (Which can be considered to be 1), since the elite is connected to all other agents in that group and has some influence on the neighbors (all the agents). Consequently, one possible factor to be analyzed is the influential power of the elite. (For example, reduce the influential power to 1/2 so that the elite connects to only half of the agents in that group.
+In these two models, we can see that the influential power of the elite is in extreme conditions. For the first model, the influential power of the elite is zero, since all the edges are generated in a completely random way, and all the agents in the group are the same. In the second model, in influential power of the elite is the most (Which can be considered to be 1), since the elite is connected to all other agents in that group and has some influence on the neighbors (all the agents). Consequently, one possible factor to be analyzed is the influential power of the elite. (For example, reduce the influential power to 1/2 so that the elite connects to only half of the agents in that group.
 
 
 ## People's opinions and the dynamic of opinions
@@ -28,8 +28,26 @@ The code can generate the data of the network and export it to the Gephi softwar
 
 ***
 In the network, there are 100 agents. The first 50 of them are people with "positive" opinions, and the last 50 are with "negative". 
+In the graph, red is the positive opinion, and blue one is the negative. The purple one is considered to be a more neutral opinion compared with the red and the blue ones.
 
-At the beginning
+In the beginning, we do not see a very clear polarization within both groups, since there are some opinions that are neutral (in purple)
+
+![stochastic00000](https://user-images.githubusercontent.com/92605041/166131256-1244b4f7-3e71-43fb-ab15-2c2e81f84853.png)
+
+After 100,000 times of iterations, the degree of polarization is obviously increased.
+
+![stochastic99999](https://user-images.githubusercontent.com/92605041/166131363-697b9125-7ffc-480d-8a5a-125c4bf1e05a.png)
+
+The figure below shows the changing of polarization as the times of iteration increased,
+
+![SBM](https://user-images.githubusercontent.com/92605041/166131425-28437a33-6a43-424c-922a-c0888818c1c6.png)
+
+We can see a rapid increase in polarization, around 100 to 1000 times. In the end, the degree of polarization becomes extreme.
+### Codes and Files
+All codes and files are contained in the folder [stochastic](https://github.com/aminrahimian/social-media-elites/tree/main/stochastic).
+
+
+
 
 
 
