@@ -18,5 +18,8 @@ In the simulation, 100 agents are included in the network, where 50 of them have
 The dynamic (changing) of the opinions are based on the Echo-Chamber Model discussed by K. Sasahara, W. Chen, H. Peng, G. L. Ciampaglia, A. Flammini and F. Menczer. ([Social influence and unfollowing accelerate the emergence of echo chambers](https://link.springer.com/article/10.1007/s42001-020-00084-7)) In the model, 100,000 iterations are being considered.
 
 ## Polarization Quantification
-To quantify the polarization, the study uses Sarle’s Bimodality Coefficient, introduced by C. Musco, I. Ramesh, J. Ugander and R. Teal Witter in the article [How to Quantify Polarization in Models of Opinion Dynamics](https://arxiv.org/abs/2110.11981). It is calculated by the skewness  and kurtosis 
+To quantify the polarization, the study uses Sarle’s Bimodality Coefficient, introduced by C. Musco, I. Ramesh, J. Ugander and R. Teal Witter in the article [How to Quantify Polarization in Models of Opinion Dynamics](https://arxiv.org/abs/2110.11981). It is calculated by skewness and kurtosis. The equation is also introduced in the article.
+![1651373051(1)](https://user-images.githubusercontent.com/92605041/166129959-874f2851-57dc-4cc9-856b-8a7911c07e02.png)
+
+
 
