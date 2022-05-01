@@ -21,5 +21,15 @@ The dynamic (changing) of the opinions are based on the Echo-Chamber Model discu
 To quantify the polarization, the study uses Sarle’s Bimodality Coefficient, introduced by C. Musco, I. Ramesh, J. Ugander and R. Teal Witter in the article [How to Quantify Polarization in Models of Opinion Dynamics](https://arxiv.org/abs/2110.11981). It is calculated by skewness and kurtosis. The equation is also introduced in the article.
 ![1651373051(1)](https://user-images.githubusercontent.com/92605041/166129959-874f2851-57dc-4cc9-856b-8a7911c07e02.png)
 
+# Computing Polarization
+## Stochastic Block Model
+### Visualization
+The code can generate the data of the network and export it to the Gephi software. 
+
+***
+In the network, there are 100 agents. The first 50 of them are people with "positive" opinions, and the last 50 are with "negative". 
+
+At the beginning
+
 
 
