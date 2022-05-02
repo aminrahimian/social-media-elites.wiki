@@ -25,6 +25,7 @@ To quantify the polarization, the study uses Sarle’s Bimodality Coefficient, i
 ## Stochastic Block Model
 ### Visualization
 The code can generate the data of the network and export it to the Gephi software. 
+From the visualization, we can see the clear structure of the models. These graphs are generated based on one of the sample created by simulation.
 
 ***
 In the network, there are 100 agents. The first 50 of them are people with "positive" opinions, and the last 50 are with "negative". 
@@ -45,6 +46,24 @@ The figure below shows the changing of polarization as the times of iteration in
 We can see a rapid increase in polarization, around 100 to 1000 times. In the end, the degree of polarization becomes extreme.
 ### Codes and Files
 All codes and files are contained in the folder [stochastic](https://github.com/aminrahimian/social-media-elites/tree/main/stochastic).
+
+## Elites Model (Extreme Condition, k = 1)
+### Visualization
+In the beginning, we do not see a very clear polarization within both groups, since there are some opinions that are neutral (in purple)
+
+
+![elites00000](https://user-images.githubusercontent.com/92605041/166173284-6d87cdab-2790-4a0c-8930-8880c1fb390e.png)
+
+After 100,000 times of iterations, the degree of polarization is obviously increased. However, the degree is not serious compared with the sample from SBM.
+
+![elites99999](https://user-images.githubusercontent.com/92605041/166173320-acf27249-0fa3-46e9-b2fa-d68b97de372f.png)
+
+The figure below shows the changing of polarization as the times of iteration increased,
+
+![Elites](https://user-images.githubusercontent.com/92605041/166173350-1b85fb9b-7ea4-4bc2-a774-62850bbeaff2.png)
+
+However, we can not conclude that the elites model is better to avoid polarization, based only on these two samples. More simulations should be generated to make a reasonable conclusion.
+
 
 
 
