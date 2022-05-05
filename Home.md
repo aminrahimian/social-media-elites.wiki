@@ -77,3 +77,7 @@ From the analysis above, we can see a very sudden increase in the degree of pola
 
 
 
+***
+
+### The Influential Power of the Elites
+As discussed before, the influential power may be a very important factor that could influence the final result of the degree of polarization. To find out a more reliable relationship, one further work to do is to figure out the function between polarization and the influential power (if any), and the confidence interval based on different influential power should also be considered. 
