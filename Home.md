@@ -75,6 +75,18 @@ In the figure, the red lines are the tendency of polarization degree calculated 
 ### The Sharp Transition in Both Cases
 From the analysis above, we can see a very sudden increase in the degree of polarization in both cases. It is very possible that there is some reasons behind it (For example, mathematical). Thus, the next step is to try another model to see the effects. To be specific, here I tried the stochastic block model with only 1 block there (But, the expected value of the edges and the total number of agents in the network is the same as the previous models). By doing a similar procedure and analysis as the previous two models, here we find out that:
 
+Beginning:
+
+![oneblock00000](https://user-images.githubusercontent.com/92605041/166850503-76f4b73a-10aa-4672-919d-b0e8f0b19152.png)
+
+End:
+
+![oneblock99999](https://user-images.githubusercontent.com/92605041/166850693-0335876a-8376-4dda-91df-471cb37f22e5.png)
+
+For the polarization calculation, it also finds out that the degree of polarization has a rapid increase at the time of 100-1000 iterations. Thus, the number of blocks may not be a significant factor to control the degree of polarization.
+
+![OneBlockPolarization](https://user-images.githubusercontent.com/92605041/166851935-3b83a18f-6c83-4eaf-9616-17a1523dc7c2.png)
+
 
 
 ***
